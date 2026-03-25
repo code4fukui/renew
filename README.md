@@ -1,17 +1,21 @@
 # renew
-日本語のREADMEはこちらです: [README.ja.md](README.ja.md)
 
-One-sentence description: An interactive map of the RENEW 2023 event location, featuring marked locations of participating companies and facilities.
+A Web/Code project by [Code for FUKUI](https://github.com/code4fukui).
 
-## Demo
-The RENEW 2023 map is available at [https://code4fukui.github.io/renew/renew-2023-map.html](https://code4fukui.github.io/renew/renew-2023-map.html).
+**Live demo**: https://code4fukui.github.io/renew/renew-2023-map.html/
 
-## Features
-- Interactive map of the RENEW 2023 event location
-- Marked locations of participating companies and facilities
+## Technology Stack
 
-## Data / API
-The map data is generated from a KML file using the GooglePlaceAPI.
+
+## Installation & Setup
+
+No build step required. Clone the repository and open `index.html` in a browser,
+or visit the live demo at https://code4fukui.github.io/renew/renew-2023-map.html/
+
+## Contributing
+
+Contributions are welcome. Please open an issue or pull request on GitHub.
 
 ## License
-This project is licensed under the [MIT License](LICENSE).
+
+MIT License. See [LICENSE](./LICENSE) for details.
